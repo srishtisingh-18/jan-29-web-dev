@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #outer{background-color: aquamarine;
+    height: 100px;
+width: 100px;}
+
+ #innner{background-color: aquamarine;
+    height: 10px;
+width: 10px;}
+
+ #middle{background-color:blue;
+    height:50px;
+width:50x;}
+</style>
+<body>
+    <div id="outer">
+        <div id ="middle">
+            <button id="inner">click</button>
+        </div>
+    </div>
+    <script>
+        let outer=document.querySelector("#outer")
+        let middle=document.querySelector("#middle")
+        let inner=document.querySelector("#inner")
+
+        outer.addEventListener("click",function(event){
+        event.startpropogation();
+    alert("outer div")},true)
+
+    middle.addEventListener("click",function(event){
+        event.startpropogation();
+    alert("middle div")},true)
+
+
+    outer.addEventListener("click",function(event){
+        event.startpropogation();
+    alert("inner div")},true)
+
+
+
+    </script>
+
+</body>
+</html>
